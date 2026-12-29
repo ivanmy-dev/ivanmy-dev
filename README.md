@@ -40,6 +40,8 @@ $$\color{#F5F5DC}{\text{Indie Game Developer • Chile}}$$
 
 <br><br>
 
+#
+
 <div align="center">
 
 <br>
@@ -305,9 +307,12 @@ Solo Developer, Lead Programmer, UI Designer
 
 🔒 Private Repository
 
+<br>
 </div>
 
-<br><br>
+#
+
+<br>
 
 <p align="center">
   <a href="https://ivanmy-dev.github.io" target="_blank"><img src="assets/social-portfolio.svg" width="40" height="40" alt="Portfolio Website"/></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/-ivanmy" target="_blank"><img src="assets/social-linkedin.svg" width="40" height="40" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;<a href="https://ivanmy.itch.io" target="_blank"><img src="assets/social-itchio.svg" width="40" height="40" alt="Itch.io Profile"/></a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/_ivanmy/" target="_blank"><img src="assets/social-instagram.svg" width="40" height="40" alt="Personal Instagram"/></a>
