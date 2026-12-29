@@ -38,173 +38,305 @@ $$\color{#F5F5DC}{\text{Indie Game Developer • Chile}}$$
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ivanmy-dev&theme=tokyonight" alt="GitHub Profile Details" width="700" />
 </p>
 
-<br>
+<br><br>
 
----
-
-<div align="center">
-
-### $$\color{#F5F5DC}{\text{GAMES}}$$
-
-</div>
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>ORINN</h3>
-      <p><sub><strong>RPG • Metroidvania • Platformer • Unity</strong></sub></p>
-      <p><strong>Status:</strong> In development<br>
-      <strong>Role:</strong> Solo Developer, Lead Programmer, Game Design, UI/UX & Concept</p>
-      <p>
-        <a href="https://ivanmy.itch.io/orinn" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="25" alt="Itch.io"/></a>
-        <a href="https://ivanmy-dev.github.io/paginas/orinn/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" height="25" alt="Portfolio"/></a>
-        <a href="https://www.instagram.com/orinn.oficial" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="25" alt="Orinn Instagram"/></a>
-      </p>
-      <sub>🔒 Private Repository</sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>PIXELFEST</h3>
-      <p><sub><strong>Rhythm • Arcade • Microgames • Unity</strong></sub></p>
-      <p><strong>Status:</strong> In development<br>
-      <strong>Role:</strong> Solo Developer, Lead Programmer, Game Design, UI/UX & Technical Artist</p>
-      <p>
-        <a href="https://ivanmy.itch.io/pixelfest" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="25" alt="Itch.io"/></a>
-        <a href="https://ivanmy-dev.github.io/paginas/pixelfest/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" height="25" alt="Portfolio"/></a>
-        <a href="https://youtu.be/QKDmTh9RlMw?si=qGSV8S3Nww5mV74b" target="_blank"><img src="https://img.shields.io/badge/GAMEPLAY-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="25" alt="Gameplay"/></a>
-      </p>
-      <sub>🔒 Private Repository</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>32 SEGUNDOS</h3>
-      <p><sub><strong>Puzzle • Culture • Microgames • Unity</strong></sub></p>
-      <p><strong>Status:</strong> In development<br>
-      <strong>Role:</strong> Gameplay & UI Programmer<br>
-      <em>Abstract Chile Game Jam 2025 · #7 Overall (Top 2 Presentation &amp; Theme)</em></p>
-      <p>
-        <a href="https://ikodesu.itch.io/32-segundos" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="25" alt="Itch.io"/></a>
-        <a href="https://ivanmy-dev.github.io/paginas/32-segundos/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" height="25" alt="Portfolio"/></a>
-        <a href="https://itch.io/jam/abstract-chile-game-jam/rate/3866480" target="_blank"><img src="https://img.shields.io/badge/JAM-4B6F44?style=for-the-badge&logo=itch.io&logoColor=white" height="25" alt="Jam Submission"/></a>
-      </p>
-      <sub>🔒 Private Repository</sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>SHOOT THE BEAT</h3>
-      <p><sub><strong>Action • Minimalist • Shooter • Unity</strong></sub></p>
-      <p><strong>Status:</strong> Concluded<br>
-      <strong>Role:</strong> Gameplay & UI Programmer, Game Designer, UI/UX<br>
-      <em>Santo Tomás Second Game Jam · 2nd Place 🏆</em></p>
-      <p>
-        <a href="https://ivanmy.itch.io/shoot-the-beat" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="25" alt="Itch.io"/></a>
-        <a href="https://ivanmy-dev.github.io/paginas/shoot-the-beat/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" height="25" alt="Portfolio"/></a>
-      </p>
-      <p>
-        <a href="https://github.com/ivanmy-dev/ShootTheBeatv1.0.git" target="_blank"><img src="https://img.shields.io/badge/v1.0-2F2F2F?style=for-the-badge&logo=github&logoColor=white" height="24" alt="v1.0 Repo"/></a>
-        <a href="https://github.com/ivanmy-dev/ShootTheBeat_JamVersion-ScapeSpace-.git" target="_blank"><img src="https://img.shields.io/badge/v0.1_JAM-2F2F2F?style=for-the-badge&logo=github&logoColor=white" height="24" alt="Jam Repo"/></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>THE JOURNEY OF MIGAS</h3>
-      <p><sub><strong>Platformer • Action • Comedy • Construct 3</strong></sub></p>
-      <p><strong>Status:</strong> Concluded<br>
-      <strong>Role:</strong> Lead Programmer, Game Designer, UI/UX<br>
-      <em>Santo Tomás First Game Jam · 2nd Place 🏆</em></p>
-      <p>
-        <a href="https://ivanmy.itch.io/the-journey-of-migas" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="25" alt="Itch.io"/></a>
-        <a href="https://ivanmy-dev.github.io/paginas/the-journey-of-migas/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" height="25" alt="Portfolio"/></a>
-        <a href="https://youtu.be/ZsFWNQhQrVs" target="_blank"><img src="https://img.shields.io/badge/TRAILER-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="25" alt="Trailer"/></a>
-      </p>
-      <sub>❌ No Repository Available</sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>SAMURAI FIGHTERS</h3>
-      <p><sub><strong>Action • Platformer • Pixel Art • Construct 3</strong></sub></p>
-      <p><strong>Status:</strong> Prototype (On Hold)<br>
-      <strong>Role:</strong> Solo Developer, Gameplay, UI & Pixel Art<br>
-      2D action-platformer prototype featuring a Street Fighter style final boss battle</p>
-      <p>
-        <a href="https://ivanmy.itch.io/samurai-fighters" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="25" alt="Itch.io"/></a>
-        <a href="https://ivanmy-dev.github.io/paginas/samurai-fighters/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" height="25" alt="Portfolio"/></a>
-      </p>
-      <sub>🔒 Archive Pending Upload</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>ENTRELÍNEAS</h3>
-      <p><sub><strong>2D Narrative • Interactive Experience • Unity</strong></sub></p>
-      <p><strong>Status:</strong> Completed (Devlog in Progress)<br>
-      <strong>Role:</strong> Solo Developer, Lead Programmer, Technical Artist & Concept<br>
-      Atmospheric narrative game with hidden-message mechanics</p>
-      <sub>🔒 Private Repository · Soon on Itch.io</sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>GENETRACE</h3>
-      <p><sub><strong>Action • VR • Wave Shooter • Unity</strong></sub></p>
-      <p><strong>Status:</strong> Prototype Concluded<br>
-      <strong>Role:</strong> Solo Developer, Lead Programmer, Game Design & UI/UX<br>
-      VR wave shooter developed for Meta Quest 3S</p>
-      <p>
-        <a href="https://ivanmy-dev.github.io/paginas/genetrace/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" height="25" alt="Portfolio"/></a>
-        <a href="https://github.com/ivanmy-dev/Genetrace.git" target="_blank"><img src="https://img.shields.io/badge/v0.1_REPO-2F2F2F?style=for-the-badge&logo=github&logoColor=white" height="25" alt="Genetrace Repo"/></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br>
-
----
+<p align="right">
+  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
+</p>
 
 <div align="center">
 
-### $$\color{#F5F5DC}{\text{APPS · TOOLS}}$$
+### $$\color{#4B6F44}{\text{PIXELFEST}}$$
+$$\color{#F5F5DC}{\text{Rhythm • Arcade • Microgames • Unity}}$$
+
+**Status:** In development
+<br>**Role:** Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project Creator & Concept
+
+<br>
+
+<a href="https://ivanmy.itch.io/pixelfest" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
+<a href="https://ivanmy-dev.github.io/paginas/pixelfest/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
+<a href="https://youtu.be/QKDmTh9RlMw?si=qGSV8S3Nww5mV74b" target="_blank"><img src="https://img.shields.io/badge/GAMEPLAY-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Gameplay" /></a>
+
+<br><br>
+
+🔒 Private Repository
+
+<br>
+</div>
+
+#
+
+<p align="right">
+  <img src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/>
+</p>
+
+<div align="center">
+
+### $$\color{#4B6F44}{\text{IVÀNMY TOOLS}}$$
+$$\color{#F5F5DC}{\text{Web Toolkit • Vite • HTML5 • CSS • JavaScript}}$$
+
+**Status:** Completed
+<br>**Role:** Solo Developer, Software Architect, UI/UX & Front-End
+<br>Create static QR codes (GenQR), compress files, and convert document & image formats locally in the browser
+
+<br>
+
+<a href="https://ivanmy.itch.io/tools" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
+<a href="https://ivanmy-dev.github.io/paginas/apps/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
+
+<br><br>
+
+🔓 Public Repository
+
+<a href="https://github.com/ivanmy-dev/IvanMY-Tools" target="_blank"><img src="https://img.shields.io/badge/GITHUB_REPO-2F2F2F?style=for-the-badge&logo=github&logoColor=white" alt="IvanMY Tools Repo" /></a>
+
+<br>
+</div>
+
+#
+
+<p align="right">
+  <img src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/>
+</p>
+
+<div align="center">
+
+### $$\color{#4B6F44}{\text{STICKERS CON SONIDO}}$$
+$$\color{#F5F5DC}{\text{Android App • Kotlin • JavaScript}}$$
+
+**Status:** Released
+<br>**Role:** Solo Developer, Mobile & UI/UX
+<br>Free Android app to create WhatsApp stickers with audio from video links or local files, with clip trimming and Notes export
+
+<br>
+
+<a href="https://ivanmy.itch.io/stickersconsonido" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
+<a href="https://ivanmy-dev.github.io/paginas/apps/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
+
+<br><br>
+
+🔓 Public Repository
+
+<a href="https://github.com/ivanmy-dev/Stickers-con-Sonido-by-IvanMY" target="_blank"><img src="https://img.shields.io/badge/GITHUB_REPO-2F2F2F?style=for-the-badge&logo=github&logoColor=white" alt="Stickers Repo" /></a>
+
+<br>
+</div>
+
+#
+
+<p align="right">
+  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
+</p>
+
+<div align="center">
+
+### $$\color{#4B6F44}{\text{ORINN}}$$
+$$\color{#F5F5DC}{\text{RPG • Metroidvania • Platformer • Unity}}$$
+
+**Status:** In development
+<br>**Role:** Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
+
+<br>
+
+<a href="https://ivanmy.itch.io/orinn" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
+<a href="https://ivanmy-dev.github.io/paginas/orinn/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
+<a href="https://www.instagram.com/orinn.oficial" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Orinn Instagram" /></a>
+
+<br><br>
+
+🔒 Private Repository
+
+<br>
+</div>
+
+#
+
+<p align="right">
+  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
+</p>
+
+<div align="center">
+
+### $$\color{#4B6F44}{\text{32 SEGUNDOS}}$$
+$$\color{#F5F5DC}{\text{Puzzle • Culture • Microgames • Unity}}$$
+
+**Status:** In development
+<br>**Role:** Gameplay & UI Programmer
+<br>*Developed for Abstract Chile Game Jam 2025 · Ranked #7 Overall (Top 2 Presentation & Theme)*
+
+<br>
+
+<a href="https://ikodesu.itch.io/32-segundos" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
+<a href="https://ivanmy-dev.github.io/paginas/32-segundos/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
+<a href="https://itch.io/jam/abstract-chile-game-jam/rate/3866480" target="_blank"><img src="https://img.shields.io/badge/JAM_SUBMISSION-4B6F44?style=for-the-badge&logo=itch.io&logoColor=white" alt="Jam Submission" /></a>
+
+<br><br>
+
+🔒 Private Repository
+
+<br>
+</div>
+
+#
+
+<p align="right">
+  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
+</p>
+
+<div align="center">
+
+### $$\color{#4B6F44}{\text{SHOOT THE BEAT}}$$
+$$\color{#F5F5DC}{\text{Action • Minimalist • Shooter • Unity}}$$
+
+**Status:** Concluded
+<br>**Role:** Gameplay & UI Programmer, Game Designer, UI/UX
+<br>*Developed for Santo Tomás Second Game Jam · Won 2nd Place 🏆*
+
+<br>
+
+<a href="https://ivanmy.itch.io/shoot-the-beat" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
+<a href="https://ivanmy-dev.github.io/paginas/shoot-the-beat/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
+
+<br><br>
+
+🔓 Public Repository
+
+<a href="https://github.com/ivanmy-dev/ShootTheBeatv1.0.git" target="_blank"><img src="https://img.shields.io/badge/VERSION%201.0-2F2F2F?style=for-the-badge&logo=github&logoColor=white" alt="v1.0 Repo" /></a>
+<a href="https://github.com/ivanmy-dev/ShootTheBeat_JamVersion-ScapeSpace-.git" target="_blank"><img src="https://img.shields.io/badge/VERSION%200.1%20JAM-2F2F2F?style=for-the-badge&logo=github&logoColor=white" alt="Jam Repo" /></a>
+
+<br>
+</div>
+
+#
+
+<p align="right">
+  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
+</p>
+
+<div align="center">
+
+### $$\color{#4B6F44}{\text{THE JOURNEY OF MIGAS}}$$
+$$\color{#F5F5DC}{\text{Platformer • Action • Comedy • Construct 3}}$$
+
+**Status:** Concluded
+<br>**Role:** Lead Programmer, Game Designer, UI/UX
+<br>*Developed for Santo Tomás First Game Jam · Won 2nd Place 🏆*
+
+<br>
+
+<a href="https://ivanmy.itch.io/the-journey-of-migas" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
+<a href="https://ivanmy-dev.github.io/paginas/the-journey-of-migas/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
+<a href="https://youtu.be/ZsFWNQhQrVs" target="_blank"><img src="https://img.shields.io/badge/TRAILER-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Trailer" /></a>
+
+<br><br>
+
+❌ No Repository Available
+
+<br>
+</div>
+
+#
+
+<p align="right">
+  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
+</p>
+
+<div align="center">
+
+### $$\color{#4B6F44}{\text{SAMURAI FIGHTERS}}$$
+$$\color{#F5F5DC}{\text{Action • Platformer • Pixel Art • Construct 3}}$$
+
+**Status:** Prototype (On Hold)
+<br>**Role:** Solo Developer, Gameplay, UI & Pixel Art
+<br>2D action-platformer prototype featuring a Street Fighter style final boss battle
+
+<br>
+
+<a href="https://ivanmy.itch.io/samurai-fighters" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
+<a href="https://ivanmy-dev.github.io/paginas/samurai-fighters/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
+
+<br><br>
+
+🔒 Archive Pending Upload
+
+<br>
+</div>
+
+#
+
+<p align="right">
+  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
+</p>
+
+<div align="center">
+
+### $$\color{#4B6F44}{\text{GENETRACE}}$$
+$$\color{#F5F5DC}{\text{Action • VR • Wave Shooter • Unity}}$$
+
+**Status:** Prototype Concluded
+<br>Developed in Oculus Meta Quest 3S
+<br>**Role:** Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
+
+<br>
+
+<a href="https://ivanmy-dev.github.io/paginas/genetrace/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
+
+<br><br>
+
+🔓 Public Repository
+
+<a href="https://github.com/ivanmy-dev/Genetrace.git" target="_blank"><img src="https://img.shields.io/badge/VERSION%200.1-2F2F2F?style=for-the-badge&logo=github&logoColor=white" alt="v0.1 Repo" /></a>
+
+<br>
+</div>
+
+#
+
+<p align="right">
+  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
+</p>
+
+<div align="center">
+
+### $$\color{#4B6F44}{\text{ENTRELÍNEAS}}$$
+$$\color{#F5F5DC}{\text{2D Narrative • Interactive Experience • Unity}}$$
+
+**Status:** Completed (Post-Release Devlog in Progress)
+<br>Personal narrative project with atmospheric visuals and hidden-message mechanics
+<br>**Role:** Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project Creator & Concept
+
+<br>
+
+🔒 Private Repository
+
+*Soon to be published on Itch.io alongside an upcoming development log*
+
+<br>
+</div>
+
+#
+
+<p align="right">
+  <img src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/>
+</p>
+
+<div align="center">
+
+### $$\color{#4B6F44}{\text{LIGNUM}}$$
+$$\color{#F5F5DC}{\text{Mobile App • Firebase • C++ • Flutter}}$$
+
+**Status:** In Progress (On Hold)
+<br>**Role:** Solo Developer, Lead Programmer, UI Designer
+<br>A personalized mobile application designed for couples, featuring sync mechanics and custom interfaces
+
+<br>
+
+🔒 Private Repository
 
 </div>
 
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>IVÀNMY TOOLS</h3>
-      <p><sub><strong>Web Toolkit • Vite • HTML5 • CSS • JavaScript</strong></sub></p>
-      <p><strong>Status:</strong> Completed<br>
-      <strong>Role:</strong> Solo Developer, UI/UX & Front-End<br>
-      Browser toolkit to create static QR codes (GenQR), compress files, and convert document & image formats locally</p>
-      <p>
-        <a href="https://ivanmy.itch.io/tools" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="25" alt="Itch.io"/></a>
-        <a href="https://ivanmy-dev.github.io/paginas/apps/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" height="25" alt="Portfolio"/></a>
-        <a href="https://github.com/ivanmy-dev/IvanMY-Tools" target="_blank"><img src="https://img.shields.io/badge/REPO-2F2F2F?style=for-the-badge&logo=github&logoColor=white" height="25" alt="IvanMY Tools Repo"/></a>
-      </p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>STICKERS CON SONIDO</h3>
-      <p><sub><strong>Android App • Kotlin • JavaScript</strong></sub></p>
-      <p><strong>Status:</strong> Released<br>
-      <strong>Role:</strong> Solo Developer, Mobile & UI/UX<br>
-      Free Android app to create WhatsApp stickers with audio from video links or local files, with clip trimming and Notes export</p>
-      <p>
-        <a href="https://ivanmy.itch.io/stickersconsonido" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="25" alt="Itch.io"/></a>
-        <a href="https://ivanmy-dev.github.io/paginas/apps/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" height="25" alt="Portfolio"/></a>
-        <a href="https://github.com/ivanmy-dev/Stickers-con-Sonido-by-IvanMY" target="_blank"><img src="https://img.shields.io/badge/REPO-2F2F2F?style=for-the-badge&logo=github&logoColor=white" height="25" alt="Stickers Repo"/></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <h3>LIGNUM</h3>
-      <p><sub><strong>Mobile App • Firebase • C++ • Flutter</strong></sub></p>
-      <p><strong>Status:</strong> In Progress (On Hold)<br>
-      <strong>Role:</strong> Solo Developer, Lead Programmer, UI Designer<br>
-      Personalized mobile application designed for couples, featuring sync mechanics and custom interfaces</p>
-      <sub>🔒 Private Repository</sub>
-    </td>
-  </tr>
-</table>
-
-<br>
+<br><br>
 
 <p align="center">
   <a href="https://ivanmy-dev.github.io" target="_blank"><img src="assets/social-portfolio.svg" width="40" height="40" alt="Portfolio Website"/></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/-ivanmy" target="_blank"><img src="assets/social-linkedin.svg" width="40" height="40" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;<a href="https://ivanmy.itch.io" target="_blank"><img src="assets/social-itchio.svg" width="40" height="40" alt="Itch.io Profile"/></a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/_ivanmy/" target="_blank"><img src="assets/social-instagram.svg" width="40" height="40" alt="Personal Instagram"/></a>
