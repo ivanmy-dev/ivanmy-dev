@@ -42,7 +42,9 @@ $$\color{#F5F5DC}{\text{Indie Game Developer • Chile}}$$
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{PIXELFEST}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="44" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{PIXELFEST}}$$
 $$\color{#F5F5DC}{\text{Rhythm • Arcade • Microgames • Unity}}$$
 
 **In development**
@@ -55,8 +57,6 @@ Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project C
 <a href="https://ivanmy-dev.github.io/paginas/pixelfest/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
 <a href="https://www.instagram.com/p/DcjD9ZtSaDH/" target="_blank"><img src="https://img.shields.io/badge/TEASER-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Watch Teaser" /></a>
 
-<br><br>
-
 🔒 Private Repository
 
 <br>
@@ -66,7 +66,9 @@ Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project C
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{IVÀNMY TOOLS}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="36" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{IVÀNMY TOOLS}}$$
 $$\color{#F5F5DC}{\text{Web Toolkit • Vite • HTML5 • CSS • JavaScript}}$$
 
 **Completed**
@@ -79,8 +81,6 @@ Solo Developer, Software Architect, UI/UX & Front-End
 <a href="https://ivanmy.itch.io/tools" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
 <a href="https://ivanmy-dev.github.io/paginas/apps/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
 
-<br><br>
-
 🔓 Public Repository
 
 <a href="https://github.com/ivanmy-dev/IvanMY-Tools" target="_blank"><img src="https://img.shields.io/badge/GITHUB_REPO-2F2F2F?style=for-the-badge&logo=github&logoColor=white" alt="IvanMY Tools Repo" /></a>
@@ -92,7 +92,9 @@ Solo Developer, Software Architect, UI/UX & Front-End
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{STICKERS CON SONIDO}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="36" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{STICKERS CON SONIDO}}$$
 $$\color{#F5F5DC}{\text{Android App • Kotlin • JavaScript}}$$
 
 **Released**
@@ -105,8 +107,6 @@ Solo Developer, Mobile & UI/UX
 <a href="https://ivanmy.itch.io/stickersconsonido" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
 <a href="https://ivanmy-dev.github.io/paginas/apps/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
 
-<br><br>
-
 🔓 Public Repository
 
 <a href="https://github.com/ivanmy-dev/Stickers-con-Sonido-by-IvanMY" target="_blank"><img src="https://img.shields.io/badge/GITHUB_REPO-2F2F2F?style=for-the-badge&logo=github&logoColor=white" alt="Stickers Repo" /></a>
@@ -118,7 +118,9 @@ Solo Developer, Mobile & UI/UX
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{ORINN}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="44" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{ORINN}}$$
 $$\color{#F5F5DC}{\text{RPG • Metroidvania • Platformer • Unity}}$$
 
 **In development**
@@ -131,8 +133,6 @@ Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
 <a href="https://ivanmy-dev.github.io/paginas/orinn/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
 <a href="https://www.instagram.com/orinn.oficial" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Orinn Instagram" /></a>
 
-<br><br>
-
 🔒 Private Repository
 
 <br>
@@ -142,7 +142,9 @@ Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{32 SEGUNDOS}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="44" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{32 SEGUNDOS}}$$
 $$\color{#F5F5DC}{\text{Puzzle • Culture • Microgames • Unity}}$$
 
 **In development**
@@ -156,8 +158,6 @@ Gameplay & UI Programmer
 <a href="https://ivanmy-dev.github.io/paginas/32-segundos/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
 <a href="https://itch.io/jam/abstract-chile-game-jam/rate/3866480" target="_blank"><img src="https://img.shields.io/badge/JAM_SUBMISSION-4B6F44?style=for-the-badge&logo=itch.io&logoColor=white" alt="Jam Submission" /></a>
 
-<br><br>
-
 🔒 Private Repository
 
 <br>
@@ -167,7 +167,9 @@ Gameplay & UI Programmer
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{SHOOT THE BEAT}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="44" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{SHOOT THE BEAT}}$$
 $$\color{#F5F5DC}{\text{Action • Minimalist • Shooter • Unity}}$$
 
 **Concluded**
@@ -179,8 +181,6 @@ Gameplay & UI Programmer, Game Designer, UI/UX
 
 <a href="https://ivanmy.itch.io/shoot-the-beat" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
 <a href="https://ivanmy-dev.github.io/paginas/shoot-the-beat/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
-
-<br><br>
 
 🔓 Public Repository
 
@@ -194,7 +194,9 @@ Gameplay & UI Programmer, Game Designer, UI/UX
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{THE JOURNEY OF MIGAS}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="44" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{THE JOURNEY OF MIGAS}}$$
 $$\color{#F5F5DC}{\text{Platformer • Action • Comedy • Construct 3}}$$
 
 **Concluded**
@@ -208,8 +210,6 @@ Lead Programmer, Game Designer, UI/UX
 <a href="https://ivanmy-dev.github.io/paginas/the-journey-of-migas/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
 <a href="https://youtu.be/ZsFWNQhQrVs" target="_blank"><img src="https://img.shields.io/badge/TRAILER-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Trailer" /></a>
 
-<br><br>
-
 ❌ No Repository Available
 
 <br>
@@ -219,7 +219,9 @@ Lead Programmer, Game Designer, UI/UX
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{SAMURAI FIGHTERS}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="44" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{SAMURAI FIGHTERS}}$$
 $$\color{#F5F5DC}{\text{Action • Platformer • Pixel Art • Construct 3}}$$
 
 **Prototype (On Hold)**
@@ -232,8 +234,6 @@ Solo Developer, Gameplay, UI & Pixel Art
 <a href="https://ivanmy.itch.io/samurai-fighters" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
 <a href="https://ivanmy-dev.github.io/paginas/samurai-fighters/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
 
-<br><br>
-
 🔒 Archive Pending Upload
 
 <br>
@@ -243,7 +243,9 @@ Solo Developer, Gameplay, UI & Pixel Art
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{GENETRACE}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="44" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{GENETRACE}}$$
 $$\color{#F5F5DC}{\text{Action • VR • Wave Shooter • Unity}}$$
 
 **Prototype Concluded**
@@ -254,8 +256,6 @@ Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
 <br>
 
 <a href="https://ivanmy-dev.github.io/paginas/genetrace/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
-
-<br><br>
 
 🔓 Public Repository
 
@@ -268,7 +268,9 @@ Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{ENTRELÍNEAS}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="44" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{ENTRELÍNEAS}}$$
 $$\color{#F5F5DC}{\text{2D Narrative • Interactive Experience • Unity}}$$
 
 **Completed (Post-Release Devlog in Progress)**
@@ -289,7 +291,9 @@ Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project C
 
 <div align="center">
 
-### <img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{LIGNUM}}$$
+<br>
+
+### <img align="left" src="assets/spacer.png" width="36" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{LIGNUM}}$$
 $$\color{#F5F5DC}{\text{Mobile App • Firebase • C++ • Flutter}}$$
 
 **In Progress (On Hold)**
