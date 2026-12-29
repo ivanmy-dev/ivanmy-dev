@@ -40,23 +40,20 @@ $$\color{#F5F5DC}{\text{Indie Game Developer • Chile}}$$
 
 <br><br>
 
-<p align="right">
-  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{PIXELFEST}}$$
+### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{PIXELFEST}}$$
 $$\color{#F5F5DC}{\text{Rhythm • Arcade • Microgames • Unity}}$$
 
-**Status:** In development
-<br>**Role:** Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project Creator & Concept
+**In development**
+
+Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project Creator & Concept
 
 <br>
 
 <a href="https://ivanmy.itch.io/pixelfest" target="_blank"><img src="https://img.shields.io/badge/ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
 <a href="https://ivanmy-dev.github.io/paginas/pixelfest/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-F5F5DC?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio" /></a>
-<a href="https://youtu.be/QKDmTh9RlMw?si=qGSV8S3Nww5mV74b" target="_blank"><img src="https://img.shields.io/badge/GAMEPLAY-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Gameplay" /></a>
+<a href="https://www.instagram.com/p/DcjD9ZtSaDH/" target="_blank"><img src="https://img.shields.io/badge/TEASER-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Watch Teaser" /></a>
 
 <br><br>
 
@@ -67,17 +64,14 @@ $$\color{#F5F5DC}{\text{Rhythm • Arcade • Microgames • Unity}}$$
 
 #
 
-<p align="right">
-  <img src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{IVÀNMY TOOLS}}$$
+### <img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{IVÀNMY TOOLS}}$$
 $$\color{#F5F5DC}{\text{Web Toolkit • Vite • HTML5 • CSS • JavaScript}}$$
 
-**Status:** Completed
-<br>**Role:** Solo Developer, Software Architect, UI/UX & Front-End
+**Completed**
+
+Solo Developer, Software Architect, UI/UX & Front-End
 <br>Create static QR codes (GenQR), compress files, and convert document & image formats locally in the browser
 
 <br>
@@ -96,17 +90,14 @@ $$\color{#F5F5DC}{\text{Web Toolkit • Vite • HTML5 • CSS • JavaScript}}$
 
 #
 
-<p align="right">
-  <img src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{STICKERS CON SONIDO}}$$
+### <img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{STICKERS CON SONIDO}}$$
 $$\color{#F5F5DC}{\text{Android App • Kotlin • JavaScript}}$$
 
-**Status:** Released
-<br>**Role:** Solo Developer, Mobile & UI/UX
+**Released**
+
+Solo Developer, Mobile & UI/UX
 <br>Free Android app to create WhatsApp stickers with audio from video links or local files, with clip trimming and Notes export
 
 <br>
@@ -125,17 +116,14 @@ $$\color{#F5F5DC}{\text{Android App • Kotlin • JavaScript}}$$
 
 #
 
-<p align="right">
-  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{ORINN}}$$
+### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{ORINN}}$$
 $$\color{#F5F5DC}{\text{RPG • Metroidvania • Platformer • Unity}}$$
 
-**Status:** In development
-<br>**Role:** Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
+**In development**
+
+Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
 
 <br>
 
@@ -152,17 +140,14 @@ $$\color{#F5F5DC}{\text{RPG • Metroidvania • Platformer • Unity}}$$
 
 #
 
-<p align="right">
-  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{32 SEGUNDOS}}$$
+### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{32 SEGUNDOS}}$$
 $$\color{#F5F5DC}{\text{Puzzle • Culture • Microgames • Unity}}$$
 
-**Status:** In development
-<br>**Role:** Gameplay & UI Programmer
+**In development**
+
+Gameplay & UI Programmer
 <br>*Developed for Abstract Chile Game Jam 2025 · Ranked #7 Overall (Top 2 Presentation & Theme)*
 
 <br>
@@ -180,17 +165,14 @@ $$\color{#F5F5DC}{\text{Puzzle • Culture • Microgames • Unity}}$$
 
 #
 
-<p align="right">
-  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{SHOOT THE BEAT}}$$
+### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{SHOOT THE BEAT}}$$
 $$\color{#F5F5DC}{\text{Action • Minimalist • Shooter • Unity}}$$
 
-**Status:** Concluded
-<br>**Role:** Gameplay & UI Programmer, Game Designer, UI/UX
+**Concluded**
+
+Gameplay & UI Programmer, Game Designer, UI/UX
 <br>*Developed for Santo Tomás Second Game Jam · Won 2nd Place 🏆*
 
 <br>
@@ -210,17 +192,14 @@ $$\color{#F5F5DC}{\text{Action • Minimalist • Shooter • Unity}}$$
 
 #
 
-<p align="right">
-  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{THE JOURNEY OF MIGAS}}$$
+### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{THE JOURNEY OF MIGAS}}$$
 $$\color{#F5F5DC}{\text{Platformer • Action • Comedy • Construct 3}}$$
 
-**Status:** Concluded
-<br>**Role:** Lead Programmer, Game Designer, UI/UX
+**Concluded**
+
+Lead Programmer, Game Designer, UI/UX
 <br>*Developed for Santo Tomás First Game Jam · Won 2nd Place 🏆*
 
 <br>
@@ -238,17 +217,14 @@ $$\color{#F5F5DC}{\text{Platformer • Action • Comedy • Construct 3}}$$
 
 #
 
-<p align="right">
-  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{SAMURAI FIGHTERS}}$$
+### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{SAMURAI FIGHTERS}}$$
 $$\color{#F5F5DC}{\text{Action • Platformer • Pixel Art • Construct 3}}$$
 
-**Status:** Prototype (On Hold)
-<br>**Role:** Solo Developer, Gameplay, UI & Pixel Art
+**Prototype (On Hold)**
+
+Solo Developer, Gameplay, UI & Pixel Art
 <br>2D action-platformer prototype featuring a Street Fighter style final boss battle
 
 <br>
@@ -265,18 +241,15 @@ $$\color{#F5F5DC}{\text{Action • Platformer • Pixel Art • Construct 3}}$$
 
 #
 
-<p align="right">
-  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{GENETRACE}}$$
+### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{GENETRACE}}$$
 $$\color{#F5F5DC}{\text{Action • VR • Wave Shooter • Unity}}$$
 
-**Status:** Prototype Concluded
+**Prototype Concluded**
+
+Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
 <br>Developed in Oculus Meta Quest 3S
-<br>**Role:** Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
 
 <br>
 
@@ -293,18 +266,15 @@ $$\color{#F5F5DC}{\text{Action • VR • Wave Shooter • Unity}}$$
 
 #
 
-<p align="right">
-  <img src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{ENTRELÍNEAS}}$$
+### <img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{ENTRELÍNEAS}}$$
 $$\color{#F5F5DC}{\text{2D Narrative • Interactive Experience • Unity}}$$
 
-**Status:** Completed (Post-Release Devlog in Progress)
+**Completed (Post-Release Devlog in Progress)**
+
+Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project Creator & Concept
 <br>Personal narrative project with atmospheric visuals and hidden-message mechanics
-<br>**Role:** Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project Creator & Concept
 
 <br>
 
@@ -317,17 +287,14 @@ $$\color{#F5F5DC}{\text{2D Narrative • Interactive Experience • Unity}}$$
 
 #
 
-<p align="right">
-  <img src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/>
-</p>
-
 <div align="center">
 
-### $$\color{#4B6F44}{\text{LIGNUM}}$$
+### <img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{LIGNUM}}$$
 $$\color{#F5F5DC}{\text{Mobile App • Firebase • C++ • Flutter}}$$
 
-**Status:** In Progress (On Hold)
-<br>**Role:** Solo Developer, Lead Programmer, UI Designer
+**In Progress (On Hold)**
+
+Solo Developer, Lead Programmer, UI Designer
 <br>A personalized mobile application designed for couples, featuring sync mechanics and custom interfaces
 
 <br>
