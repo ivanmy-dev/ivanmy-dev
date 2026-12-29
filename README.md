@@ -71,10 +71,10 @@ Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project C
 ### <img align="left" src="assets/spacer.png" width="36" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{IVÀNMY TOOLS}}$$
 $$\color{#F5F5DC}{\text{Web Toolkit • Vite • HTML5 • CSS • JavaScript}}$$
 
-**Completed**
+**Released**
 
 Solo Developer, Software Architect, UI/UX & Front-End
-<br>Create static QR codes (GenQR), compress files, and convert document & image formats locally in the browser
+<br>Create static QR codes, compress files, and convert document & image formats locally in the browser
 
 <br>
 
@@ -150,7 +150,7 @@ $$\color{#F5F5DC}{\text{Puzzle • Culture • Microgames • Unity}}$$
 **In development**
 
 Gameplay & UI Programmer
-<br>*Developed for Abstract Chile Game Jam 2025 · Ranked #7 Overall (Top 2 Presentation & Theme)*
+<br>*Developed for Abstract Chile Game Jam 2025 · Ranked #7 Overall · Top 2 Presentation & Theme*
 
 <br>
 
@@ -224,7 +224,7 @@ Lead Programmer, Game Designer, UI/UX
 ### <img align="left" src="assets/spacer.png" width="44" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{SAMURAI FIGHTERS}}$$
 $$\color{#F5F5DC}{\text{Action • Platformer • Pixel Art • Construct 3}}$$
 
-**Prototype (On Hold)**
+**Prototype · On Hold**
 
 Solo Developer, Gameplay, UI & Pixel Art
 <br>2D action-platformer prototype featuring a Street Fighter style final boss battle
@@ -273,7 +273,7 @@ Solo Developer, Lead Programmer, Game Design, UI/UX, Project Creator & Concept
 ### <img align="left" src="assets/spacer.png" width="44" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/GAME-4B6F44?style=flat-square" alt="Game"/> $$\color{#4B6F44}{\text{ENTRELÍNEAS}}$$
 $$\color{#F5F5DC}{\text{2D Narrative • Interactive Experience • Unity}}$$
 
-**Completed (Post-Release Devlog in Progress)**
+**Concluded · Devlog in Progress**
 
 Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project Creator & Concept
 <br>Personal narrative project with atmospheric visuals and hidden-message mechanics
@@ -296,7 +296,7 @@ Solo Developer, Lead Programmer, Game Design, UI/UX, Technical Artist, Project C
 ### <img align="left" src="assets/spacer.png" width="36" height="20" alt=""/><img align="right" src="https://img.shields.io/badge/APP-5C5C54?style=flat-square" alt="App"/> $$\color{#4B6F44}{\text{LIGNUM}}$$
 $$\color{#F5F5DC}{\text{Mobile App • Firebase • C++ • Flutter}}$$
 
-**In Progress (On Hold)**
+**In Progress · On Hold**
 
 Solo Developer, Lead Programmer, UI Designer
 <br>A personalized mobile application designed for couples, featuring sync mechanics and custom interfaces
